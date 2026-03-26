@@ -1,0 +1,47 @@
+body{
+    background-image: url(steam.webp);
+    background-size: cover;
+}
+
+.cerceve{
+    background-color: rgb(78, 78, 78);
+    height: 1950px;
+    width: 1200px;
+    margin: auto;
+}
+
+.ustbaslik{
+    background-color: rgb(32, 32, 32);
+    width: 1200px;
+    height: 170px;
+  
+}
+
+.menu{
+    width: 1200px;
+    height: 50px;
+}
+
+.menu div{
+    float: left;
+    width: 240px;
+    height: 50px;
+    background-color: black;
+    font-size: 40px;
+}
+
+.menu div a{
+    text-decoration: none;
+    padding-left: 45px;
+    padding-right: 20px;
+}
+
+.menu div :hover{
+    background-color: rgb(31, 31, 31);
+}
+
+.bolum{
+    width: 1200px;
+    height: 400px;
+    margin-top: 20px;
+}
